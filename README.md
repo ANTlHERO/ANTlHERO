@@ -17,7 +17,7 @@ ILL RMK MY GITHUB LKATER
 PLS!! PLSSSS!!! DECO MY TREE!! IBEFGGGGG!!!!!! and sign ata... heh.
 
 
-<a href="https://decomytree.link/send-message?tree=JTY58YKT&l=en">DECOMYTREEEEE</a> -_- <a href="https://tams.atabook.org/">SIGNATA!!</a>
+<a href="https://colormytree.me/2026/01M8SPT02N0BWN31N25P25HTES">COLORMYTREEEEE</a> -_- <a href="https://tams.atabook.org/">SIGNATA!!</a>
 
 <sub> gitub @BloodyBeautiful dni...and his fwiends uwu🥺
 
