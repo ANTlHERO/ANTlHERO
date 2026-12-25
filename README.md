@@ -14,7 +14,7 @@
 hi sign ata... heh.
 
 
-<a href="https://guns.lol/qunt/"></a> -_- <a href="https://tams.atabook.org/">SIGNATA!!</a>
+<a href="https://guns.lol/qunt/">gunslol</a> -_- <a href="https://tams.atabook.org/">SIGNATA!!</a>
 
 <sub> gitub @BloodyBeautiful dni...and his fwiends uwu🥺
 
